@@ -736,6 +736,8 @@
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ExtractorHTML</span><span class="p">(</span><span class="s2">&quot;remove_tag&quot;</span><span class="p">,</span> <span class="n">true</span><span class="p">)</span>
 
 <span class="n">ExtractorHTML</span><span class="p">(</span><span class="s2">&quot;expand_character_reference&quot;</span><span class="p">,</span> <span class="n">true</span><span class="p">)</span>
+
+<span class="n">ExtractorHTML</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">,</span> <span class="s2">&quot;article&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -775,6 +777,15 @@
 <span class="w">  </span>--extractors<span class="w"> </span><span class="s1">&#39;ExtractorHTML(&quot;expand_character_reference&quot;, false)&#39;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--value<span class="w"> </span><span class="s2">&quot;&lt;html&gt;&lt;body&gt;He&amp;lt;ll&amp;gt;o&lt;/body&gt;&lt;/html&gt;&quot;</span>
 <span class="c1"># [[0,1337566253.89858,0.000355720520019531],{&quot;extracted&quot;:&quot;He&amp;lt;ll&amp;gt;o&quot;}]</span>
+</pre></div>
+</div>
+<p><a class="reference internal" href="#extractor-html-selector"><span class="std std-ref">selector</span></a>を使うと、指定されたHTMLタグ内のコンテンツのみを抽出できます。これはページのメインコンテンツのみを抽出したいときに便利です。</p>
+<!-- groonga-command -->
+<p>実行例：</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>extract<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--extractors<span class="w"> </span><span class="s1">&#39;ExtractorHTML(&quot;selector&quot;, &quot;article&quot;)&#39;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--value<span class="w"> </span><span class="s2">&quot;&lt;nav&gt;Menu&lt;/nav&gt;&lt;article&gt;Hello&lt;/article&gt;&lt;footer&gt;Footer&lt;/footer&gt;&quot;</span>
+<span class="c1"># [[0,1337566253.89858,0.000355720520019531],{&quot;extracted&quot;:&quot;Hello&quot;}]</span>
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">ExtractorHTML</span></code> を語彙表に割り当てると、語彙表は抽出されたテキストの内容をインデックスします。元のHTMLはデータカラムに保持されます。</p>
@@ -848,6 +859,22 @@ load<span class="w"> </span>--table<span class="w"> </span>Contents
 <p>これが <code class="docutils literal notranslate"><span class="pre">true</span></code> の場合、 <code class="docutils literal notranslate"><span class="pre">&amp;lt;</span></code> などの名前付き文字参照と <code class="docutils literal notranslate"><span class="pre">&amp;#x3042;</span></code> などの数値文字参照の両方が、対応する文字に展開されます。 <code class="docutils literal notranslate"><span class="pre">false</span></code> の場合、文字参照はそのまま残されます。</p>
 <p>デフォルト値は <code class="docutils literal notranslate"><span class="pre">true</span></code> です。</p>
 </section>
+<section id="extractor-html-selector">
+<span id="selector"></span><h4><span class="section-number">7.7.2.1.4.1.3. </span><code class="docutils literal notranslate"><span class="pre">selector</span></code><a class="headerlink" href="#extractor-html-selector" title="Link to this heading">#</a></h4>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 16.1.6.</span></p>
+</div>
+<p>テキストコンテンツを抽出したい要素を指定します。要素外のテキストコンテンツは無視されます。</p>
+<p><code class="docutils literal notranslate"><span class="pre">article</span></code>や<code class="docutils literal notranslate"><span class="pre">h1</span></code>などのタグ名のみがサポートされています。タグ名は大文字と小文字を区別しません。例えば<code class="docutils literal notranslate"><span class="pre">article</span></code>は<code class="docutils literal notranslate"><span class="pre">&lt;article&gt;</span></code>と<code class="docutils literal notranslate"><span class="pre">&lt;ARTICLE&gt;</span></code>の両方を対象にします。</p>
+<p>一致する要素が複数ある場合は、すべてのテキストコンテンツが連結されます。<a class="reference internal" href="#extractor-html-remove-tag"><span class="std std-ref">remove_tag</span></a>が<code class="docutils literal notranslate"><span class="pre">false</span></code>の場合でも、一致した要素のタグは削除されます。</p>
+<p>以下の制限事項があります。</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">article#main</span></code>や<code class="docutils literal notranslate"><span class="pre">article.main</span></code>のようなIDセレクタやクラスセレクタはサポートされていません。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&lt;div&gt;&lt;div&gt;&lt;/div&gt;...&lt;/div&gt;</span></code>のように、同じタグが入れ子になっている要素はサポートされていません。指定されたタグ名の最初の終了タグまでが抽出されます。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">&lt;/p&gt;</span></code>のない<code class="docutils literal notranslate"><span class="pre">&lt;p&gt;</span></code>のように、終了タグが省略された要素はサポートされていません。</p></li>
+</ul>
+<p>デフォルト値はセレクタなしです。すべてのテキストコンテンツが抽出されます。</p>
+</section>
 </section>
 </section>
 <section id="see-also">
@@ -913,6 +940,7 @@ load<span class="w"> </span>--table<span class="w"> </span>Contents
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#optional-parameters">7.7.2.1.4.1. 省略可能引数</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#extractor-html-remove-tag">7.7.2.1.4.1.1. <code class="docutils literal notranslate"><span class="pre">remove_tag</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#extractor-html-expand-character-reference">7.7.2.1.4.1.2. <code class="docutils literal notranslate"><span class="pre">expand_character_reference</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#extractor-html-selector">7.7.2.1.4.1.3. <code class="docutils literal notranslate"><span class="pre">selector</span></code></a></li>
 </ul>
 </li>
 </ul>

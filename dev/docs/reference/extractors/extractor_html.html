@@ -740,6 +740,8 @@ this case.</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">ExtractorHTML</span><span class="p">(</span><span class="s2">&quot;remove_tag&quot;</span><span class="p">,</span> <span class="n">true</span><span class="p">)</span>
 
 <span class="n">ExtractorHTML</span><span class="p">(</span><span class="s2">&quot;expand_character_reference&quot;</span><span class="p">,</span> <span class="n">true</span><span class="p">)</span>
+
+<span class="n">ExtractorHTML</span><span class="p">(</span><span class="s2">&quot;selector&quot;</span><span class="p">,</span> <span class="s2">&quot;article&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
 </section>
@@ -784,6 +786,16 @@ are still removed in this case:</p>
 <span class="w">  </span>--extractors<span class="w"> </span><span class="s1">&#39;ExtractorHTML(&quot;expand_character_reference&quot;, false)&#39;</span><span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--value<span class="w"> </span><span class="s2">&quot;&lt;html&gt;&lt;body&gt;He&amp;lt;ll&amp;gt;o&lt;/body&gt;&lt;/html&gt;&quot;</span>
 <span class="c1"># [[0,1337566253.89858,0.000355720520019531],{&quot;extracted&quot;:&quot;He&amp;lt;ll&amp;gt;o&quot;}]</span>
+</pre></div>
+</div>
+<p>You can extract only the content in the specified HTML tag by <a class="reference internal" href="#extractor-html-selector"><span class="std std-ref">selector</span></a>.
+This is useful when you want to extract only the main content of a page:</p>
+<!-- groonga-command -->
+<p>Execution example:</p>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>extract<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--extractors<span class="w"> </span><span class="s1">&#39;ExtractorHTML(&quot;selector&quot;, &quot;article&quot;)&#39;</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--value<span class="w"> </span><span class="s2">&quot;&lt;nav&gt;Menu&lt;/nav&gt;&lt;article&gt;Hello&lt;/article&gt;&lt;footer&gt;Footer&lt;/footer&gt;&quot;</span>
+<span class="c1"># [[0,1337566253.89858,0.000355720520019531],{&quot;extracted&quot;:&quot;Hello&quot;}]</span>
 </pre></div>
 </div>
 <p>When you attach <code class="docutils literal notranslate"><span class="pre">ExtractorHTML</span></code> to a lexicon, the lexicon indexes the
@@ -863,6 +875,28 @@ corresponding characters. If this is <code class="docutils literal notranslate">
 kept as-is.</p>
 <p>The default value is <code class="docutils literal notranslate"><span class="pre">true</span></code>.</p>
 </section>
+<section id="extractor-html-selector">
+<span id="selector"></span><h4><span class="section-number">7.7.2.1.4.1.3. </span><code class="docutils literal notranslate"><span class="pre">selector</span></code><a class="headerlink" href="#extractor-html-selector" title="Link to this heading">#</a></h4>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 16.1.6.</span></p>
+</div>
+<p>Specifies elements to extract text content from.
+Text content out of the elements is ignored.</p>
+<p>Only a tag name such as <code class="docutils literal notranslate"><span class="pre">article</span></code> and <code class="docutils literal notranslate"><span class="pre">h1</span></code> is supported.
+Tag names are compared case-insensitively.
+For example, <code class="docutils literal notranslate"><span class="pre">article</span></code> matches both of <code class="docutils literal notranslate"><span class="pre">&lt;article&gt;</span></code> and <code class="docutils literal notranslate"><span class="pre">&lt;ARTICLE&gt;</span></code>.</p>
+<p>If multiple elements match, text content in all of them is concatenated.
+The tags of the matched elements themselves aren’t included even when <a class="reference internal" href="#extractor-html-remove-tag"><span class="std std-ref">remove_tag</span></a> is <code class="docutils literal notranslate"><span class="pre">false</span></code>.</p>
+<p>There are the following limitations:</p>
+<ul class="simple">
+<li><p>ID selectors and class selectors such as <code class="docutils literal notranslate"><span class="pre">article#main</span></code> and <code class="docutils literal notranslate"><span class="pre">article.main</span></code> aren’t supported.</p></li>
+<li><p>Nested elements that have the same tag name such as <code class="docutils literal notranslate"><span class="pre">&lt;div&gt;&lt;div&gt;&lt;/div&gt;...&lt;/div&gt;</span></code> aren’t supported.
+The first end tag of the specified tag name ends the matched element.</p></li>
+<li><p>Elements whose end tags are omitted such as <code class="docutils literal notranslate"><span class="pre">&lt;p&gt;</span></code> without <code class="docutils literal notranslate"><span class="pre">&lt;/p&gt;</span></code> aren’t supported.</p></li>
+</ul>
+<p>The default value is no selector.
+It means that all text content is extracted.</p>
+</section>
 </section>
 </section>
 <section id="see-also">
@@ -928,6 +962,7 @@ kept as-is.</p>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#optional-parameters">7.7.2.1.4.1. Optional parameters</a><ul class="nav section-nav flex-column">
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#extractor-html-remove-tag">7.7.2.1.4.1.1. <code class="docutils literal notranslate"><span class="pre">remove_tag</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#extractor-html-expand-character-reference">7.7.2.1.4.1.2. <code class="docutils literal notranslate"><span class="pre">expand_character_reference</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#extractor-html-selector">7.7.2.1.4.1.3. <code class="docutils literal notranslate"><span class="pre">selector</span></code></a></li>
 </ul>
 </li>
 </ul>

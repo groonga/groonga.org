@@ -406,6 +406,7 @@ var groonga_2groonga_8h =
     [ "grn_match_info", "groonga_2groonga_8h.html#a6589bbefdd74d4b98e6b62f8ed3e5186", null ],
     [ "grn_obj", "groonga_2groonga_8h.html#a907ed57b4771c954f759a9f0faaf57b2", null ],
     [ "grn_obj_flags", "groonga_2groonga_8h.html#a0249c31f8f84c87473d3e447d301f168", null ],
+    [ "grn_obj_flush_options", "groonga_2groonga_8h.html#a3a435ff9797060b510748e6efa5ec480", null ],
     [ "grn_obj_header", "groonga_2groonga_8h.html#ae80336a6f7f54d76035a4ad65267344a", null ],
     [ "grn_plugin_func", "groonga_2groonga_8h.html#a4894bd27fdc0fff97fe93cc763941f5c", null ],
     [ "grn_proc_func", "groonga_2groonga_8h.html#a47bf216276edd3a52d56a7f9929d7624", null ],
@@ -530,6 +531,12 @@ var groonga_2groonga_8h =
       [ "GRN_LOG_INFO", "groonga_2groonga_8h.html#a8dda5231f18477c8b5e8236e7a9429d4ae49372e12a068ef248690efdec6ba5c3", null ],
       [ "GRN_LOG_DEBUG", "groonga_2groonga_8h.html#a8dda5231f18477c8b5e8236e7a9429d4a9a6f17517d8c10bcff6c9c41d61599f8", null ],
       [ "GRN_LOG_DUMP", "groonga_2groonga_8h.html#a8dda5231f18477c8b5e8236e7a9429d4acb716f0ed155c1051f6fdf770ae25c9d", null ]
+    ] ],
+    [ "grn_obj_flush_target", "groonga_2groonga_8h.html#a6e27b7f8f1c66a7f0e23ad4bd888254f", [
+      [ "GRN_OBJ_FLUSH_TARGET_OBJECT", "groonga_2groonga_8h.html#a6e27b7f8f1c66a7f0e23ad4bd888254fa538d9539921b140c75abe797442b0b78", null ],
+      [ "GRN_OBJ_FLUSH_TARGET_RECURSIVE", "groonga_2groonga_8h.html#a6e27b7f8f1c66a7f0e23ad4bd888254fab6b569e1712ec551af2158364dd8b78b", null ],
+      [ "GRN_OBJ_FLUSH_TARGET_RECURSIVE_DEPENDENT", "groonga_2groonga_8h.html#a6e27b7f8f1c66a7f0e23ad4bd888254fa68b6f35030beececb9f02e3fe433004f", null ],
+      [ "GRN_OBJ_FLUSH_TARGET_OPENED", "groonga_2groonga_8h.html#a6e27b7f8f1c66a7f0e23ad4bd888254fa2b8595cc952a6ae7170395214ab9e5a6", null ]
     ] ],
     [ "grn_operator", "groonga_2groonga_8h.html#a6332c3a098e3efed9965032d497597fe", [
       [ "GRN_OP_PUSH", "groonga_2groonga_8h.html#a6332c3a098e3efed9965032d497597feabaad33ba471aa9a9fbc225e3af486e6e", null ],
@@ -822,7 +829,12 @@ var groonga_2groonga_8h =
     [ "grn_obj_delete_hook", "groonga_2groonga_8h.html#af12f52b1055a37356243cc3f707528b7", null ],
     [ "grn_obj_expire", "groonga_2groonga_8h.html#a0f67e516d07f87fee51a1909bd5eecd5", null ],
     [ "grn_obj_flush", "groonga_2groonga_8h.html#aa9a947f567dc7c0c7d8fec46562aac85", null ],
+    [ "grn_obj_flush_full", "groonga_2groonga_8h.html#a48c81bfbeb8f5764f8c87feefaac7229", null ],
     [ "grn_obj_flush_only_opened", "groonga_2groonga_8h.html#a2356495b271baf4a4af38bf0325ea358", null ],
+    [ "grn_obj_flush_options_close", "groonga_2groonga_8h.html#a677d9db7b167e486ceaaa6ac09f987a0", null ],
+    [ "grn_obj_flush_options_get_target", "groonga_2groonga_8h.html#a794606bf42ae6cfc2f28bfd31d6590fd", null ],
+    [ "grn_obj_flush_options_open", "groonga_2groonga_8h.html#a9856d410193d6a54bb2d23fd718664a3", null ],
+    [ "grn_obj_flush_options_set_target", "groonga_2groonga_8h.html#a3b1311921ac48740fe4841a3a2df5a88", null ],
     [ "grn_obj_flush_recursive", "groonga_2groonga_8h.html#a626281ce2546db8bf0e1a9278bd2edbd", null ],
     [ "grn_obj_flush_recursive_dependent", "groonga_2groonga_8h.html#ab0f95e86a819205b5cc97483ec529812", null ],
     [ "grn_obj_get_element_info", "groonga_2groonga_8h.html#ab7dcf6207bd1dbddc95c9b62f10c6b24", null ],

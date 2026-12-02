@@ -1,5 +1,16 @@
 var NAVTREEINDEX8 =
 {
+"scorer_8h.html#a433c0f640ff4d71480959ddf6cf6c8ac":[5,0,1,0,52,10],
+"scorer_8h.html#a4cb578aa0899bbd5c5d825e21b9f323b":[5,0,1,0,52,13],
+"scorer_8h.html#a641ac657e3dd39ebc0abc4c9496d6974":[5,0,1,0,52,5],
+"scorer_8h.html#a7e7da8ba233b2c3c5b4a7bb4c1122960":[5,0,1,0,52,6],
+"scorer_8h.html#a8017a79e8e141dca2b464d345d58ee30":[5,0,1,0,52,4],
+"scorer_8h.html#a806811d16d7e641a6443773329543112":[5,0,1,0,52,2],
+"scorer_8h.html#a894be6e2e6e6f49c89163c75137eee8b":[5,0,1,0,52,9],
+"scorer_8h.html#a9270cb41b1ac1f405c7220474cfeaf28":[5,0,1,0,52,0],
+"scorer_8h.html#aa24ea3e97be27f82928021c8ebdff2d9":[5,0,1,0,52,1],
+"scorer_8h.html#aabdd3048b63a64a327d7a9ce4a3029bd":[5,0,1,0,52,14],
+"scorer_8h.html#ab88190fe1b4804dd055fd506e09934ab":[5,0,1,0,52,3],
 "scorer_8h.html#adc3fe594e49b427e9d3f513ba78bdde9":[5,0,1,0,52,12],
 "scorer_8h_source.html":[5,0,1,0,52],
 "selector_8h.html":[5,0,1,0,53],
@@ -238,16 +249,5 @@ var NAVTREEINDEX8 =
 "struct__grn__tokenizer__query__deprecated.html#ad135c0ad2576d58313e4a064b4219841":[4,0,21,3],
 "struct__grn__tokenizer__token.html":[4,0,22],
 "struct__grn__tokenizer__token.html#a11b1fa51dccb76f6a368d27aeafcdc94":[4,0,22,0],
-"struct__grn__tokenizer__token.html#a669ed19d9d00c1e4373a6c32573a7c6c":[4,0,22,1],
-"struct__grn__window__definition.html":[4,0,23],
-"struct__grn__window__definition.html#a08b2cc8ad9d637c61ac75ba887bdb6ba":[4,0,23,0],
-"struct__grn__window__definition.html#a9b71e87f7ff55b4640ca42b6a20264f3":[4,0,23,3],
-"struct__grn__window__definition.html#aac2cd1385f62b986946ff7bfba45254b":[4,0,23,1],
-"struct__grn__window__definition.html#af0a7aafaff3ee6aa1e208d99df58af7d":[4,0,23,2],
-"structgrn_1_1CommandArgument.html":[3,0,0,4],
-"structgrn_1_1CommandArgument.html":[4,0,0,2],
-"structgrn_1_1CommandArgument.html#a1c06f6e731893f02b58ee43d7512e767":[3,0,0,4,0],
-"structgrn_1_1CommandArgument.html#a1c06f6e731893f02b58ee43d7512e767":[4,0,0,2,0],
-"structgrn_1_1CommandArgument.html#a3a42fc1ce899f8dc99a4e97367d3a29b":[3,0,0,4,2],
-"structgrn_1_1CommandArgument.html#a3a42fc1ce899f8dc99a4e97367d3a29b":[4,0,0,2,2]
+"struct__grn__tokenizer__token.html#a669ed19d9d00c1e4373a6c32573a7c6c":[4,0,22,1]
 };

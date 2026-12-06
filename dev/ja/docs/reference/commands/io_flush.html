@@ -755,14 +755,18 @@
 </ul>
 </div></blockquote>
 </div>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 16.1.9: </span><a class="reference internal" href="#io-flush-lock"><span class="std std-ref">lock</span></a> でロックしないようにできます。</p>
+</div>
 </section>
 <section id="syntax">
 <h2><span class="section-number">7.3.27.2. </span>構文<a class="headerlink" href="#syntax" title="Link to this heading">#</a></h2>
-<p>このコマンドの引数は3つです。</p>
+<p>このコマンドの引数は4つです。</p>
 <p>すべての引数は省略可能です:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">io_flush</span> <span class="p">[</span><span class="n">target_name</span><span class="o">=</span><span class="n">null</span><span class="p">]</span>
          <span class="p">[</span><span class="n">recursive</span><span class="o">=</span><span class="n">yes</span><span class="p">]</span>
          <span class="p">[</span><span class="n">only_opened</span><span class="o">=</span><span class="n">no</span><span class="p">]</span>
+         <span class="p">[</span><span class="n">lock</span><span class="o">=</span><span class="n">yes</span><span class="p">]</span>
 </pre></div>
 </div>
 <div class="versionadded">
@@ -1133,6 +1137,23 @@
 </pre></div>
 </div>
 </section>
+<section id="lock">
+<span id="io-flush-lock"></span><h4><span class="section-number">7.3.27.4.2.4. </span><code class="docutils literal notranslate"><span class="pre">lock</span></code><a class="headerlink" href="#lock" title="Link to this heading">#</a></h4>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 16.1.9.</span></p>
+</div>
+<p>フラッシュ中に対象のオブジェクトをロックするかどうかを指定します。</p>
+<p><code class="docutils literal notranslate"><span class="pre">lock</span></code> の値は <code class="docutils literal notranslate"><span class="pre">yes</span></code> または <code class="docutils literal notranslate"><span class="pre">no</span></code> でなければいけません。デフォルトは <code class="docutils literal notranslate"><span class="pre">yes</span></code> です。</p>
+<p><code class="docutils literal notranslate"><span class="pre">yes</span></code> の場合はフラッシュ中に対象のオブジェクトをロックします。ロックしたオブジェクトはロックを解除した後にもう一度フラッシュします。そのため、2回書き込みます。</p>
+<p><code class="docutils literal notranslate"><span class="pre">no</span></code> の場合は何もロックしません。それぞれの対象のオブジェクトを1回だけフラッシュします。頻繁にフラッシュする場合は速くなります。</p>
+<p><code class="docutils literal notranslate"><span class="pre">no</span></code> を使えるのは、フラッシュ中にほかに誰も対象のオブジェクトを変更しない場合だけです。たとえば、1つのプロセスだけがデータベースを変更する場合に使えます。</p>
+<p>次の <code class="docutils literal notranslate"><span class="pre">io_flush</span></code> はロックせずにデータベースとすべてのテーブルとすべてのカラムのすべての変更を書き出します。</p>
+<p>実行例:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">io_flush</span> <span class="o">--</span><span class="n">lock</span> <span class="n">no</span>
+<span class="c1"># [[0,1337566253.89858,0.000355720520019531],true]</span>
+</pre></div>
+</div>
+</section>
 </section>
 </section>
 <section id="return-value">
@@ -1202,6 +1223,7 @@
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#target-name">7.3.27.4.2.1. <code class="docutils literal notranslate"><span class="pre">target_name</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#recursive">7.3.27.4.2.2. <code class="docutils literal notranslate"><span class="pre">recursive</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#only-opened">7.3.27.4.2.3. <code class="docutils literal notranslate"><span class="pre">only_opened</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#lock">7.3.27.4.2.4. <code class="docutils literal notranslate"><span class="pre">lock</span></code></a></li>
 </ul>
 </li>
 </ul>

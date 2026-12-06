@@ -766,14 +766,18 @@ you can’t run the following commands while <code class="docutils literal notra
 </ul>
 </div></blockquote>
 </div>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 16.1.9: </span>You can disable the lock by <a class="reference internal" href="#io-flush-lock"><span class="std std-ref">lock</span></a>.</p>
+</div>
 </section>
 <section id="syntax">
 <h2><span class="section-number">7.3.27.2. </span>Syntax<a class="headerlink" href="#syntax" title="Link to this heading">#</a></h2>
-<p>This command takes three parameters.</p>
+<p>This command takes four parameters.</p>
 <p>All parameters are optional:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">io_flush</span> <span class="p">[</span><span class="n">target_name</span><span class="o">=</span><span class="n">null</span><span class="p">]</span>
          <span class="p">[</span><span class="n">recursive</span><span class="o">=</span><span class="n">yes</span><span class="p">]</span>
          <span class="p">[</span><span class="n">only_opened</span><span class="o">=</span><span class="n">no</span><span class="p">]</span>
+         <span class="p">[</span><span class="n">lock</span><span class="o">=</span><span class="n">yes</span><span class="p">]</span>
 </pre></div>
 </div>
 <div class="versionadded">
@@ -1191,6 +1195,29 @@ and all columns:</p>
 </pre></div>
 </div>
 </section>
+<section id="lock">
+<span id="io-flush-lock"></span><h4><span class="section-number">7.3.27.4.2.4. </span><code class="docutils literal notranslate"><span class="pre">lock</span></code><a class="headerlink" href="#lock" title="Link to this heading">#</a></h4>
+<div class="versionadded">
+<p><span class="versionmodified added">Added in version 16.1.9.</span></p>
+</div>
+<p>Specifies whether target objects are locked while flushing.</p>
+<p><code class="docutils literal notranslate"><span class="pre">lock</span></code> value must be <code class="docutils literal notranslate"><span class="pre">yes</span></code> or <code class="docutils literal notranslate"><span class="pre">no</span></code>. The default is <code class="docutils literal notranslate"><span class="pre">yes</span></code>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">yes</span></code> means that target objects are locked while flushing. Locked
+objects are flushed again after they’re unlocked. So they’re written
+twice.</p>
+<p><code class="docutils literal notranslate"><span class="pre">no</span></code> means that nothing is locked. Each target object is flushed
+only once. It’s faster when you flush frequently.</p>
+<p>You can use <code class="docutils literal notranslate"><span class="pre">no</span></code> only when nobody else changes the target objects
+while flushing. For example, you can use it when only one process
+changes the database.</p>
+<p>The following <code class="docutils literal notranslate"><span class="pre">io_flush</span></code> flushes all changes in database, all tables
+and all columns without locking:</p>
+<p>Execution example:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">io_flush</span> <span class="o">--</span><span class="n">lock</span> <span class="n">no</span>
+<span class="c1"># [[0,1337566253.89858,0.000355720520019531],true]</span>
+</pre></div>
+</div>
+</section>
 </section>
 </section>
 <section id="return-value">
@@ -1260,6 +1287,7 @@ and all columns:</p>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#target-name">7.3.27.4.2.1. <code class="docutils literal notranslate"><span class="pre">target_name</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#recursive">7.3.27.4.2.2. <code class="docutils literal notranslate"><span class="pre">recursive</span></code></a></li>
 <li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#only-opened">7.3.27.4.2.3. <code class="docutils literal notranslate"><span class="pre">only_opened</span></code></a></li>
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#lock">7.3.27.4.2.4. <code class="docutils literal notranslate"><span class="pre">lock</span></code></a></li>
 </ul>
 </li>
 </ul>

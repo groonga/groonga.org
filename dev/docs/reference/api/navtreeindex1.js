@@ -235,7 +235,7 @@ var NAVTREEINDEX1 =
 "groonga_2groonga_8h.html#a023c2d3d9b1bfac328f2445d389e7ce2":[5,0,1,0,23,450],
 "groonga_2groonga_8h.html#a0249c31f8f84c87473d3e447d301f168":[5,0,1,0,23,405],
 "groonga_2groonga_8h.html#a024b447c776e31f959475738fee069fd":[5,0,1,0,23,483],
-"groonga_2groonga_8h.html#a02d1c41ecf1a4fccefb1ba94580097a1":[5,0,1,0,23,586],
+"groonga_2groonga_8h.html#a02d1c41ecf1a4fccefb1ba94580097a1":[5,0,1,0,23,588],
 "groonga_2groonga_8h.html#a033117b64eeb1064913744245c148659":[5,0,1,0,23,369],
 "groonga_2groonga_8h.html#a03e630f372dcb76476bf4be3c5628a78":[5,0,1,0,23,509],
 "groonga_2groonga_8h.html#a04edd40d52eba43ead9d7e089c6e3ba1":[5,0,1,0,23,80],
@@ -247,7 +247,7 @@ var NAVTREEINDEX1 =
 "groonga_2groonga_8h.html#a07b6bebd800cd0ac0d44af6ee13b96cb":[5,0,1,0,23,534],
 "groonga_2groonga_8h.html#a085fb579dc5c9a62b1abf7dd57e0aa5c":[5,0,1,0,23,166],
 "groonga_2groonga_8h.html#a089d08d26b766a1699c55acf9636e335":[5,0,1,0,23,217],
-"groonga_2groonga_8h.html#a08cb90a7907cebcf5b2de8d3f4f1ba4e":[5,0,1,0,23,621],
+"groonga_2groonga_8h.html#a08cb90a7907cebcf5b2de8d3f4f1ba4e":[5,0,1,0,23,623],
 "groonga_2groonga_8h.html#a0958b29b1f6be5b6e211945745879d8e":[5,0,1,0,23,477],
 "groonga_2groonga_8h.html#a09a1eafb9708cfc552001be958623ffc":[5,0,1,0,23,446]
 };

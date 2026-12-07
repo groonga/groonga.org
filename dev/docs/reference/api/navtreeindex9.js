@@ -1,5 +1,15 @@
 var NAVTREEINDEX9 =
 {
+"struct__grn__search__optarg.html#af28769544dd071a1aaca8ef9a385e7f9":[4,0,14,9],
+"struct__grn__search__optarg.html#af2f0d5772d382a730fcf32173b7f9cba":[4,0,14,6],
+"struct__grn__section.html":[4,0,15],
+"struct__grn__section.html#a24ba209d6a411ce2641b18d1963df589":[4,0,15,3],
+"struct__grn__section.html#a47e9605aa93d0018ea17ecda97905f04":[4,0,15,0],
+"struct__grn__section.html#a520887922c0880aa1e9779a346d5e052":[4,0,15,2],
+"struct__grn__section.html#afec2051b6d15d46989271306d44d1589":[4,0,15,1],
+"struct__grn__snip__mapping.html":[4,0,16],
+"struct__grn__snip__mapping.html#a1b9a18d424d6e0a24c7128c983e2178d":[4,0,16,0],
+"struct__grn__table__delete__optarg.html":[4,0,17],
 "struct__grn__table__delete__optarg.html#a9d555f5f514e407079ffed5d64fc7ff3":[4,0,17,2],
 "struct__grn__table__delete__optarg.html#ac5158da6c684d52cfa972b3f91191174":[4,0,17,0],
 "struct__grn__table__delete__optarg.html#ad43e1f49979873444e1446bedaafea85":[4,0,17,1],
@@ -239,15 +249,5 @@ var NAVTREEINDEX9 =
 "table__module_8h.html#ab5cbb9fbf0f706a9a29f51b8d1d688f0":[5,0,1,0,59,0],
 "table__module_8h.html#ab815c4ccda217569cf99bc55998a26ce":[5,0,1,0,59,18],
 "table__module_8h.html#abe125b0cdfc078b936a8d1a8e374c47b":[5,0,1,0,59,11],
-"table__module_8h.html#ad2bafcdec97edf8c8d95097d1b71de50":[5,0,1,0,59,1],
-"table__module_8h.html#adf2a9ebb574b4d0033c704bdb8c953d5":[5,0,1,0,59,4],
-"table__module_8h.html#aed9b1ddaa0bd3aecdfa33038bf1edf8a":[5,0,1,0,59,23],
-"table__module_8h.html#af363e53005751aab76132e360289c359":[5,0,1,0,59,16],
-"table__module_8h.html#af86b5e9e963b816adc175d5d24431242":[5,0,1,0,59,25],
-"table__module_8h_source.html":[5,0,1,0,59],
-"thread_8h.html":[5,0,1,0,60],
-"thread_8h.html#a0729671bb38ae6a6e07beaf49fae7d8b":[5,0,1,0,60,8],
-"thread_8h.html#a1a7a2a3d4a869438be3a20fe349a112b":[5,0,1,0,60,3],
-"thread_8h.html#a33c32b4c0dc12b725694e37c68750ee3":[5,0,1,0,60,2],
-"thread_8h.html#a4a4c7601770901a8720e4b48375d9f51":[5,0,1,0,60,9]
+"table__module_8h.html#ad2bafcdec97edf8c8d95097d1b71de50":[5,0,1,0,59,1]
 };

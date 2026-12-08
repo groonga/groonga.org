@@ -1,12 +1,7 @@
 var ii_8h =
 [
     [ "grn_ii", "ii_8h.html#a88b52fe511081be3f8a806c44ea83766", null ],
-    [ "grn_ii_buffer", "ii_8h.html#ae41f5187db806d6d5666c379dfd85e6d", null ],
     [ "grn_ii_cursor", "ii_8h.html#a5f5e3e12909c273bc26457f72602f454", null ],
-    [ "grn_ii_buffer_append", "ii_8h.html#aa309ba14e233fcfbcc8ed45195d24488", null ],
-    [ "grn_ii_buffer_close", "ii_8h.html#a786ff0d98cb2570fc774ac1864d36c94", null ],
-    [ "grn_ii_buffer_commit", "ii_8h.html#a887edda70b255ebc2256a7e396893dbe", null ],
-    [ "grn_ii_buffer_open", "ii_8h.html#a2005a78ce231d4756af0a5634e347b61", null ],
     [ "grn_ii_cursor_close", "ii_8h.html#a2f5ad32a1cfc3dec9d29a1e6c32d879e", null ],
     [ "grn_ii_cursor_get_ii", "ii_8h.html#af10a8231747089b372319bd3f5633fe4", null ],
     [ "grn_ii_cursor_next", "ii_8h.html#aabee71442bb8a99d608892bb0e2ad094", null ],

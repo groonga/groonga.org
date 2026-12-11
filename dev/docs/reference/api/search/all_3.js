@@ -16,6 +16,7 @@ var searchData=
   ['commandarguments_13',['CommandArguments',['../classgrn_1_1CommandArguments.html',1,'grn::CommandArguments'],['../classgrn_1_1CommandArguments.html#aa1c97d8b3b6049360bdf96d5b45437e9',1,'grn::CommandArguments::CommandArguments()']]],
   ['config_2eh_14',['config.h',['../config_8h.html',1,'']]],
   ['configuration_15',['Cache Mode Configuration',['../cache_8h.html#autotoc_md1',1,'']]],
-  ['ctypes_16',['ctypes',['../structgrn__str.html#a6f9c9ea34680dc1b20efc3e3747abfd6',1,'grn_str']]],
-  ['curr_17',['curr',['../struct__grn__obj.html#a26a3015b1514df72f12b76d897799dc3',1,'_grn_obj']]]
+  ['ctx_16',['ctx',['../structgrn_1_1SharedObjDeleter.html#a5f3291bab2b3cdb548dc2ca806aa85b7',1,'grn::SharedObjDeleter::ctx'],['../structgrn_1_1UniqueObjDeleter.html#a6b4b7e250ec9a92e73aa43e030e05a44',1,'grn::UniqueObjDeleter::ctx']]],
+  ['ctypes_17',['ctypes',['../structgrn__str.html#a6f9c9ea34680dc1b20efc3e3747abfd6',1,'grn_str']]],
+  ['curr_18',['curr',['../struct__grn__obj.html#a26a3015b1514df72f12b76d897799dc3',1,'_grn_obj']]]
 ];

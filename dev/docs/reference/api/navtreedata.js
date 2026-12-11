@@ -38,6 +38,7 @@ var NAVTREE =
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
+      [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
       [ "Class Members", "functions.html", [
         [ "All", "functions.html", "functions_dup" ],
         [ "Functions", "functions_func.html", null ],
@@ -61,17 +62,17 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "accessor_8h.html",
-"command_8h.html#a5e646f03d8e9316a6546149a3fbf4d75",
-"groonga_2groonga_8h.html#a09c38c543c349c50dbc7a911bfcb0a0e",
-"groonga_2groonga_8h.html#a3fcab8b46478fcc653a6febe1f563208",
-"groonga_2groonga_8h.html#a7a15ec698ae249cd8f688fbcdb8d9085",
-"groonga_2groonga_8h.html#ac9dd83501d84f7aaf64f67c90661b2ab",
-"io_8h.html#a85bbd07c15374fb7d3b47f304fbde897",
-"output_8h.html#a35b85f405dfd32dc5c8a28931a49429d",
-"raw__string_8h.html#a4d4f23234b0f9d0a803e32cd93cda012",
-"struct__grn__section.html#a520887922c0880aa1e9779a346d5e052",
-"thread_8h.html",
-"vector_8h.html#ab8595092db060581b2e6756ca76b76af"
+"config_8h.html#a765ab6243e7264aa53ebfe6843ca28d7",
+"groonga_2groonga_8h.html#a09c3b8a18fe15be1e4c4ceac04dfc01da81717285eb9c3e63d16a2579b90d7a82",
+"groonga_2groonga_8h.html#a4894bd27fdc0fff97fe93cc763941f5c",
+"groonga_2groonga_8h.html#a82d111ee8e80a2186bb983bc6c2521e1",
+"groonga_2groonga_8h.html#ad066d3e707199f621a94540409fabd75",
+"io_8h.html#af965e43b45392cef1d17db10d97c34ef",
+"output_8h.html#aabdb64eae25ce934c720327e0ba49d40",
+"request__timer_8h.html#a07635e65f9f547e0fe7de6cfe73e2899",
+"struct__grn__table__scan__hit.html",
+"thread_8h.html#a932df6c75a3077df4287d96d6f316c2f",
+"vector_8h.html#ae7d3bd4abbd388f0b5231ab587b48f87"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

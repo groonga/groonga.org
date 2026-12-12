@@ -67,12 +67,12 @@ var NAVTREEINDEX =
 "groonga_2groonga_8h.html#a4894bd27fdc0fff97fe93cc763941f5c",
 "groonga_2groonga_8h.html#a82d111ee8e80a2186bb983bc6c2521e1",
 "groonga_2groonga_8h.html#ad066d3e707199f621a94540409fabd75",
-"io_8h.html#af965e43b45392cef1d17db10d97c34ef",
-"output_8h.html#aabdb64eae25ce934c720327e0ba49d40",
-"request__timer_8h.html#a07635e65f9f547e0fe7de6cfe73e2899",
-"struct__grn__table__scan__hit.html",
-"thread_8h.html#a932df6c75a3077df4287d96d6f316c2f",
-"vector_8h.html#ae7d3bd4abbd388f0b5231ab587b48f87"
+"io_8h.html#abb4bb844d472e5b14fb567122802de02",
+"output_8h.html#a96dc6de81a353a7f52df3ab2941c47d8",
+"request__canceler_8h.html#a440dc54de341e01b77d52b4f6029f182",
+"struct__grn__table__group__result.html#a9b3f97f4fda65963fbff0d93403e3571",
+"thread_8h.html#a0729671bb38ae6a6e07beaf49fae7d8b",
+"vector_8h.html#ac0bda7ed5ea6097500c8cea643573a36"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

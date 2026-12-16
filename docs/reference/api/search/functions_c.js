@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['textbulk_0',['TextBulk',['../classgrn_1_1TextBulk.html#a6c2da067b725c377f5cd32289f4aa397',1,'grn::TextBulk']]]
+  ['uniqueobj_0',['UniqueObj',['../classgrn_1_1UniqueObj.html#aefc4feefd5843dac86f2591d6058858c',1,'grn::UniqueObj']]]
 ];

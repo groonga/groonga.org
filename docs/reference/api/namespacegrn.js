@@ -13,6 +13,8 @@ var namespacegrn =
     [ "TextBulk", "classgrn_1_1TextBulk.html", "classgrn_1_1TextBulk" ],
     [ "CommandArgument", "structgrn_1_1CommandArgument.html", "structgrn_1_1CommandArgument" ],
     [ "CommandArguments", "classgrn_1_1CommandArguments.html", "classgrn_1_1CommandArguments" ],
+    [ "SharedObjDeleter", "structgrn_1_1SharedObjDeleter.html", "structgrn_1_1SharedObjDeleter" ],
     [ "SharedObj", "classgrn_1_1SharedObj.html", "classgrn_1_1SharedObj" ],
+    [ "UniqueObjDeleter", "structgrn_1_1UniqueObjDeleter.html", "structgrn_1_1UniqueObjDeleter" ],
     [ "UniqueObj", "classgrn_1_1UniqueObj.html", "classgrn_1_1UniqueObj" ]
 ];

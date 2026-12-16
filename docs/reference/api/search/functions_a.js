@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['release_0',['release',['../classgrn_1_1SharedObj.html#ae82db4208baaface637d2f427106f87c',1,'grn::SharedObj::release()'],['../classgrn_1_1UniqueObj.html#a6d49ca43bd33bf77f97bb11e50789b85',1,'grn::UniqueObj::release()']]],
-  ['reset_1',['reset',['../classgrn_1_1SharedObj.html#a3974ec0d93784e971a9fb7cf8bcc7215',1,'grn::SharedObj::reset()'],['../classgrn_1_1UniqueObj.html#a05eee21d420ac0770854ba093d68e33e',1,'grn::UniqueObj::reset()']]]
+  ['set_0',['set',['../namespacegrn_1_1bulk.html#a484af5f20c08e64fc63cef6d87850fad',1,'grn::bulk']]],
+  ['sharedobj_1',['SharedObj',['../classgrn_1_1SharedObj.html#a1efd1647e896231ce23755e7f76bef3c',1,'grn::SharedObj::SharedObj(grn_ctx *ctx, grn_obj *obj)'],['../classgrn_1_1SharedObj.html#a6ac5a09a62bc5dcf4d037ec57816c1b1',1,'grn::SharedObj::SharedObj(grn_ctx *ctx, const char *name, int name_size)'],['../classgrn_1_1SharedObj.html#aa1074d67e4a96ebd5f608241805b2376',1,'grn::SharedObj::SharedObj(grn_ctx *ctx, grn_id id)']]]
 ];

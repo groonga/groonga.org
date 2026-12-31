@@ -1,5 +1,8 @@
 var util_8h =
 [
+    [ "GRN_CTX_INSPECT_N_BUFFERS", "util_8h.html#aef2d4d27340bed8ec7ae31435949b8c8", null ],
+    [ "grn_ctx_inspect", "util_8h.html#a32d5f9faac0369d99a79469bdf80da5f", null ],
+    [ "grn_ctx_inspect_limited", "util_8h.html#ad37d3813bbca0f69dc9d0d3400c8e8aa", null ],
     [ "grn_inspect", "util_8h.html#adc68b26fbb220c53d008e35369cf35c9", null ],
     [ "grn_inspect_encoding", "util_8h.html#aaf81554d77d0f83d379a1c36e7ab18d8", null ],
     [ "grn_inspect_indent", "util_8h.html#adb429258de901bc3773cf25a04c61973", null ],
